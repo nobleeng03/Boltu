@@ -1,0 +1,44 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+button {
+  padding: 12px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2e2e2e;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  position: relative;
+  box-shadow:
+    -4px -4px 6px rgba(255, 255, 255, 0.1),
+     4px 4px 6px rgba(0, 0, 0, 0.4);
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #3a3a3a;
+}
+
+button.active {
+  box-shadow:
+    inset 2px 2px 4px rgba(0, 0, 0, 0.5),
+    inset -2px -2px 4px rgba(255, 255, 255, 0.1);
+  transform: translate(1px, 1px);
+  background: #333;
+}
+
+.cntnt {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: none;
+}
+
+.cntnt.active {
+  display: block !important;
+}
